@@ -1,0 +1,12 @@
+# Dependencies
+node_modules
+/.pnp
+.pnp.js
+
+# Build output
+dist
+dist-ssr
+
+# Misc
+.DS_Store
+.env.local
